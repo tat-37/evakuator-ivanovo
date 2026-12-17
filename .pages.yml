@@ -1,3 +1,4 @@
+
 media:
   input: uploads
   output: /uploads
@@ -22,7 +23,8 @@ content:
         type: string
       - name: services
         label: Услуги
-        type: list
+        type: object
+        list: true
         fields:
           - name: title
             label: Название услуги
@@ -30,3 +32,7 @@ content:
           - name: description
             label: Описание
             type: string
+
+settings:
+  content:
+    merge: true
