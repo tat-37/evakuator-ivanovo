@@ -1,0 +1,32 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: settings
+    label: Настройки сайта
+    type: file
+    path: settings.json
+    fields:
+      - name: siteName
+        label: Название сайта
+        type: string
+      - name: phone
+        label: Телефон
+        type: string
+      - name: region
+        label: Регион работы
+        type: string
+      - name: schedule
+        label: График работы
+        type: string
+      - name: services
+        label: Услуги
+        type: list
+        fields:
+          - name: title
+            label: Название услуги
+            type: string
+          - name: description
+            label: Описание
+            type: string
